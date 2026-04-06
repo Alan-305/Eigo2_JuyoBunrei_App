@@ -1,0 +1,21 @@
+{
+  "hosting": {
+    "site": "kawai-studylab",
+    "public": "public",
+    "trailingSlash": true,
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "run": {
+          "serviceId": "eigo2-juyobunrei",
+          "region": "asia-northeast1"
+        }
+      }
+    ]
+  }
+}
